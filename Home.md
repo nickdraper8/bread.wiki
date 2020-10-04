@@ -2,7 +2,7 @@ Welcome to the CostShare wiki!
 
 CostShare Live -- coming soon!
 
-* Background and Overview
+* [Background and Overview](https://github.com/nickdraper8/bread/wiki/Background-and-Overview)
 * [Functionality and MVP](https://github.com/nickdraper8/costshare/wiki/Functionality-&-MVP)
 * Technologies and Technical Challenges
 * Group Members and Work Breakdown
