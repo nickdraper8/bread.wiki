@@ -1,6 +1,6 @@
-Welcome to the CostShare wiki!
+Welcome to the Bread wiki!
 
-CostShare Live -- coming soon!
+Bread Live -- coming soon!
 
 * [Background and Overview](https://github.com/nickdraper8/bread/wiki/Background-and-Overview)
 * [Functionality and MVP](https://github.com/nickdraper8/costshare/wiki/Functionality-&-MVP)
